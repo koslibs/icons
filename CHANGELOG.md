@@ -1,5 +1,11 @@
 # @koslibs/icons
 
+## 1.6.0
+
+### Minor Changes
+
+- [#11](https://github.com/koslibs/icons/pull/11) [`1c1e787`](https://github.com/koslibs/icons/commit/1c1e787a45ef4c3c7e19f7a15feab5fc1f0eaaaf) Thanks [@holypower777](https://github.com/holypower777)! - Add 15 documented GullEye icons for navigation, window controls, application sections and AI clients, with 18×18 canvases, currentColor, SVG props and individual package imports.
+
 ## 1.5.0
 
 ### Minor Changes
