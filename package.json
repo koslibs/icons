@@ -30,6 +30,10 @@
             "types": "./dist/icons/calendar-icon.d.ts",
             "import": "./dist/icons/calendar-icon.js"
         },
+        "./CardsIcon": {
+            "types": "./dist/icons/cards-icon.d.ts",
+            "import": "./dist/icons/cards-icon.js"
+        },
         "./ChartIcon": {
             "types": "./dist/icons/chart-icon.d.ts",
             "import": "./dist/icons/chart-icon.js"
@@ -62,6 +66,14 @@
             "types": "./dist/icons/circle-coin-icon.d.ts",
             "import": "./dist/icons/circle-coin-icon.js"
         },
+        "./CircleDollarIcon": {
+            "types": "./dist/icons/circle-dollar-icon.d.ts",
+            "import": "./dist/icons/circle-dollar-icon.js"
+        },
+        "./ClaudeIcon": {
+            "types": "./dist/icons/claude-icon.d.ts",
+            "import": "./dist/icons/claude-icon.js"
+        },
         "./CloseCircleIcon": {
             "types": "./dist/icons/close-circle-icon.d.ts",
             "import": "./dist/icons/close-circle-icon.js"
@@ -69,6 +81,10 @@
         "./ClubsIcon": {
             "types": "./dist/icons/clubs-icon.d.ts",
             "import": "./dist/icons/clubs-icon.js"
+        },
+        "./CodexIcon": {
+            "types": "./dist/icons/codex-icon.d.ts",
+            "import": "./dist/icons/codex-icon.js"
         },
         "./CogIcon": {
             "types": "./dist/icons/cog-icon.d.ts",
@@ -82,6 +98,10 @@
             "types": "./dist/icons/cross-icon.d.ts",
             "import": "./dist/icons/cross-icon.js"
         },
+        "./CursorIcon": {
+            "types": "./dist/icons/cursor-icon.d.ts",
+            "import": "./dist/icons/cursor-icon.js"
+        },
         "./DangerTriangleIcon": {
             "types": "./dist/icons/danger-triangle-icon.d.ts",
             "import": "./dist/icons/danger-triangle-icon.js"
@@ -89,6 +109,10 @@
         "./DatabaseIcon": {
             "types": "./dist/icons/database-icon.d.ts",
             "import": "./dist/icons/database-icon.js"
+        },
+        "./DeepSeekIcon": {
+            "types": "./dist/icons/deep-seek-icon.d.ts",
+            "import": "./dist/icons/deep-seek-icon.js"
         },
         "./DiamondsIcon": {
             "types": "./dist/icons/diamonds-icon.d.ts",
@@ -101,6 +125,10 @@
         "./FlyingSeagullsIcon": {
             "types": "./dist/icons/flying-seagulls-icon.d.ts",
             "import": "./dist/icons/flying-seagulls-icon.js"
+        },
+        "./GeminiIcon": {
+            "types": "./dist/icons/gemini-icon.d.ts",
+            "import": "./dist/icons/gemini-icon.js"
         },
         "./GridIcon": {
             "types": "./dist/icons/grid-icon.d.ts",
@@ -117,6 +145,18 @@
         "./LayersIcon": {
             "types": "./dist/icons/layers-icon.d.ts",
             "import": "./dist/icons/layers-icon.js"
+        },
+        "./LayoutDashboardIcon": {
+            "types": "./dist/icons/layout-dashboard-icon.d.ts",
+            "import": "./dist/icons/layout-dashboard-icon.js"
+        },
+        "./MaximizeIcon": {
+            "types": "./dist/icons/maximize-icon.d.ts",
+            "import": "./dist/icons/maximize-icon.js"
+        },
+        "./MinimizeIcon": {
+            "types": "./dist/icons/minimize-icon.d.ts",
+            "import": "./dist/icons/minimize-icon.js"
         },
         "./PenIcon": {
             "types": "./dist/icons/pen-icon.d.ts",
@@ -146,9 +186,21 @@
             "types": "./dist/icons/search-icon.d.ts",
             "import": "./dist/icons/search-icon.js"
         },
+        "./SidebarIcon": {
+            "types": "./dist/icons/sidebar-icon.d.ts",
+            "import": "./dist/icons/sidebar-icon.js"
+        },
         "./SpadesIcon": {
             "types": "./dist/icons/spades-icon.d.ts",
             "import": "./dist/icons/spades-icon.js"
+        },
+        "./SpadesOutlineIcon": {
+            "types": "./dist/icons/spades-outline-icon.d.ts",
+            "import": "./dist/icons/spades-outline-icon.js"
+        },
+        "./SparklesIcon": {
+            "types": "./dist/icons/sparkles-icon.d.ts",
+            "import": "./dist/icons/sparkles-icon.js"
         },
         "./TargetIcon": {
             "types": "./dist/icons/target-icon.d.ts",
@@ -166,6 +218,10 @@
             "types": "./dist/icons/tick-icon.d.ts",
             "import": "./dist/icons/tick-icon.js"
         },
+        "./TrophyCupIcon": {
+            "types": "./dist/icons/trophy-cup-icon.d.ts",
+            "import": "./dist/icons/trophy-cup-icon.js"
+        },
         "./TrophyIcon": {
             "types": "./dist/icons/trophy-icon.d.ts",
             "import": "./dist/icons/trophy-icon.js"
@@ -181,6 +237,10 @@
         "./UsersIcon": {
             "types": "./dist/icons/users-icon.d.ts",
             "import": "./dist/icons/users-icon.js"
+        },
+        "./WalletIcon": {
+            "types": "./dist/icons/wallet-icon.d.ts",
+            "import": "./dist/icons/wallet-icon.js"
         }
     },
     "files": [
