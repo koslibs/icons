@@ -134,6 +134,14 @@
             "types": "./dist/icons/external-link-icon.d.ts",
             "import": "./dist/icons/external-link-icon.js"
         },
+        "./FlagFilledIcon": {
+            "types": "./dist/icons/flag-filled-icon.d.ts",
+            "import": "./dist/icons/flag-filled-icon.js"
+        },
+        "./FlagIcon": {
+            "types": "./dist/icons/flag-icon.d.ts",
+            "import": "./dist/icons/flag-icon.js"
+        },
         "./FlyingSeagullsIcon": {
             "types": "./dist/icons/flying-seagulls-icon.d.ts",
             "import": "./dist/icons/flying-seagulls-icon.js"
@@ -169,6 +177,14 @@
         "./MinimizeIcon": {
             "types": "./dist/icons/minimize-icon.d.ts",
             "import": "./dist/icons/minimize-icon.js"
+        },
+        "./NoteFilledIcon": {
+            "types": "./dist/icons/note-filled-icon.d.ts",
+            "import": "./dist/icons/note-filled-icon.js"
+        },
+        "./NoteIcon": {
+            "types": "./dist/icons/note-icon.d.ts",
+            "import": "./dist/icons/note-icon.js"
         },
         "./PenIcon": {
             "types": "./dist/icons/pen-icon.d.ts",
