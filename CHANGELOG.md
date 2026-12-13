@@ -1,5 +1,11 @@
 # @koslibs/icons
 
+## 1.9.0
+
+### Minor Changes
+
+- [#14](https://github.com/koslibs/icons/pull/14) [`928172d`](https://github.com/koslibs/icons/commit/928172dc80d843eff872047784f6f50308928fd5) Thanks [@holypower777](https://github.com/holypower777)! - Add FlagIcon, FlagFilledIcon, NoteIcon and NoteFilledIcon for hand review actions, with 18×18 canvases, currentColor, standard SVG props and individual package imports.
+
 ## 1.8.0
 
 ### Minor Changes
