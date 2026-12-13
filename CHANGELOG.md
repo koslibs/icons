@@ -1,5 +1,11 @@
 # @koslibs/icons
 
+## 1.7.0
+
+### Minor Changes
+
+- [#12](https://github.com/koslibs/icons/pull/12) [`9c0df94`](https://github.com/koslibs/icons/commit/9c0df9459c8afa49e33c2bb0da2f7cf3fa680d4f) Thanks [@holypower777](https://github.com/holypower777)! - Add ExternalLinkIcon for opening content in a new window, with an 18×18 canvas, 1px stroke, standard SVG props and an individual package import.
+
 ## 1.6.0
 
 ### Minor Changes
