@@ -1,5 +1,7 @@
 export { ArchiveIcon } from './icons/archive-icon.js';
 export { ArrowRightIcon } from './icons/arrow-right-icon.js';
+export { BookmarkFilledIcon } from './icons/bookmark-filled-icon.js';
+export { BookmarkIcon } from './icons/bookmark-icon.js';
 export { CalendarIcon } from './icons/calendar-icon.js';
 export { CardsIcon } from './icons/cards-icon.js';
 export { ChartIcon } from './icons/chart-icon.js';

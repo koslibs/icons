@@ -26,6 +26,14 @@
             "types": "./dist/icons/arrow-right-icon.d.ts",
             "import": "./dist/icons/arrow-right-icon.js"
         },
+        "./BookmarkFilledIcon": {
+            "types": "./dist/icons/bookmark-filled-icon.d.ts",
+            "import": "./dist/icons/bookmark-filled-icon.js"
+        },
+        "./BookmarkIcon": {
+            "types": "./dist/icons/bookmark-icon.d.ts",
+            "import": "./dist/icons/bookmark-icon.js"
+        },
         "./CalendarIcon": {
             "types": "./dist/icons/calendar-icon.d.ts",
             "import": "./dist/icons/calendar-icon.js"
