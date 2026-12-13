@@ -1,5 +1,11 @@
 # @koslibs/icons
 
+## 1.8.0
+
+### Minor Changes
+
+- [#13](https://github.com/koslibs/icons/pull/13) [`44dce3b`](https://github.com/koslibs/icons/commit/44dce3b503e5375f35cb5a92931705a94d7a7574) Thanks [@holypower777](https://github.com/holypower777)! - Add BookmarkIcon and BookmarkFilledIcon for review actions, with 18×18 canvases, currentColor, standard SVG props and individual package imports.
+
 ## 1.7.0
 
 ### Minor Changes
