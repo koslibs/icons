@@ -24,6 +24,7 @@ export { DatabaseIcon } from './icons/database-icon.js';
 export { DeepSeekIcon } from './icons/deep-seek-icon.js';
 export { DiamondsIcon } from './icons/diamonds-icon.js';
 export { DotsIcon } from './icons/dots-icon.js';
+export { ExternalLinkIcon } from './icons/external-link-icon.js';
 export { FlyingSeagullsIcon } from './icons/flying-seagulls-icon.js';
 export { GeminiIcon } from './icons/gemini-icon.js';
 export { GridIcon } from './icons/grid-icon.js';

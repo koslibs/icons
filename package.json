@@ -122,6 +122,10 @@
             "types": "./dist/icons/dots-icon.d.ts",
             "import": "./dist/icons/dots-icon.js"
         },
+        "./ExternalLinkIcon": {
+            "types": "./dist/icons/external-link-icon.d.ts",
+            "import": "./dist/icons/external-link-icon.js"
+        },
         "./FlyingSeagullsIcon": {
             "types": "./dist/icons/flying-seagulls-icon.d.ts",
             "import": "./dist/icons/flying-seagulls-icon.js"
