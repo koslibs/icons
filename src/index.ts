@@ -18,6 +18,7 @@ export { CloseCircleIcon } from './icons/close-circle-icon.js';
 export { ClubsIcon } from './icons/clubs-icon.js';
 export { CodexIcon } from './icons/codex-icon.js';
 export { CogIcon } from './icons/cog-icon.js';
+export { CopyIcon } from './icons/copy-icon.js';
 export { CrossHeavyMIcon } from './icons/cross-heavy-m-icon.js';
 export { CrossIcon } from './icons/cross-icon.js';
 export { CursorIcon } from './icons/cursor-icon.js';
