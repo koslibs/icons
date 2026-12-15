@@ -98,6 +98,10 @@
             "types": "./dist/icons/cog-icon.d.ts",
             "import": "./dist/icons/cog-icon.js"
         },
+        "./CopyIcon": {
+            "types": "./dist/icons/copy-icon.d.ts",
+            "import": "./dist/icons/copy-icon.js"
+        },
         "./CrossHeavyMIcon": {
             "types": "./dist/icons/cross-heavy-m-icon.d.ts",
             "import": "./dist/icons/cross-heavy-m-icon.js"
