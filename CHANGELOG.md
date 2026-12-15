@@ -1,5 +1,11 @@
 # @koslibs/icons
 
+## 1.10.0
+
+### Minor Changes
+
+- [#15](https://github.com/koslibs/icons/pull/15) [`fb82561`](https://github.com/koslibs/icons/commit/fb825618bcfcd407f66c69bbe9b807f336b9f9cd) Thanks [@holypower777](https://github.com/holypower777)! - Add CopyIcon with an 18×18 canvas, 1px stroke, currentColor, standard SVG props and an individual package import.
+
 ## 1.9.0
 
 ### Minor Changes
