@@ -1,5 +1,11 @@
 # @koslibs/icons
 
+## 1.11.0
+
+### Minor Changes
+
+- [#16](https://github.com/koslibs/icons/pull/16) [`d7d2fc8`](https://github.com/koslibs/icons/commit/d7d2fc89091a7e296c05cde684e69a55010d55d0) Thanks [@holypower777](https://github.com/holypower777)! - Add MoonIcon and SunIcon for theme switching, with 18×18 canvases, 1px strokes, currentColor, standard SVG props and individual package imports.
+
 ## 1.10.0
 
 ### Minor Changes
